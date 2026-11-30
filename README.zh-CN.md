@@ -32,6 +32,10 @@ PanAxis 0.1.0 将 53,544 个 HOG 定位到 10 条染色体轴上，并保留了 
 
 *共识轴与 BTx623 的比较。横轴是共识 HOG 顺序，纵轴是 BTx623 基因顺序。*
 
+![Kamjin 的 5–8 号染色体上的反向 HOG 顺序，与 PanAxis 共识轴及 BTx623 比较](docs/figures/kamjin-reverse-hog-order.png)
+
+*上排展示 Kamjin（PI 660565）相对 PanAxis 共识轴的四个局部反向区块。下排使用单拷贝锚点直接比较 BTx623 与 Kamjin，在对应区域同样观察到反向顺序。珊瑚色为反向链，灰色为周围的同染色体锚点。*
+
 ```bash
 panaxis build --genes /path/to/sorghum33.genes.tsv.gz --output-dir sorghum33-rebuilt
 panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060

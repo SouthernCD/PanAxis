@@ -32,6 +32,10 @@ PanAxis 0.1.0 placed 53,544 HOGs on 10 chromosome axes and retained 1,415 unplac
 
 *BTx623 versus the consensus. The axes show consensus HOG rank and BTx623 gene rank.*
 
+![Reverse HOG order in Kamjin on chromosomes 5 through 8, with comparisons to the PanAxis consensus and BTx623](docs/figures/kamjin-reverse-hog-order.png)
+
+*Four regions in Kamjin (PI 660565) show reverse HOG order relative to the PanAxis consensus (top). The same regions show reversed order when BTx623 and Kamjin are compared using single-copy anchors (bottom). Coral marks reverse chains, and gray marks nearby same-chromosome anchors.*
+
 ```bash
 panaxis build --genes /path/to/sorghum33.genes.tsv.gz --output-dir sorghum33-rebuilt
 panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
