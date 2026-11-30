@@ -24,6 +24,14 @@ panaxis locate demo-results/coordinates.tsv HOG_X HOG_Z
 
 PanAxis 0.1.0 将 53,544 个 HOG 定位到 10 条染色体轴上，并保留了 1,415 条未定位记录。随附的输出包括[离线报告](examples/sorghum33/output/report.html)，包含 33 张 dotplot 和共识在首行的群体叠图，以及[主坐标表](examples/sorghum33/output/coordinates.tsv.gz)、[候选位置表](examples/sorghum33/output/candidates.tsv.gz)和[运行摘要](examples/sorghum33/output/summary.json)。
 
+![33 份高粱材料的群体共线性图，首行为 PanAxis 共识轴](examples/sorghum33/output/figures/cohort_collinearity.svg)
+
+*首行是 PanAxis 共识轴，色带连接相邻两行之间的共线性区块。*
+
+![高粱共识轴与 BTx623 的全基因组共线性点图](examples/sorghum33/output/figures/accession-001.svg)
+
+*共识轴与 BTx623 的比较。横轴是共识 HOG 顺序，纵轴是 BTx623 基因顺序。*
+
 ```bash
 panaxis build --genes /path/to/sorghum33.genes.tsv.gz --output-dir sorghum33-rebuilt
 panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
@@ -34,6 +42,10 @@ panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
 [基因位点输入](examples/arabidopsis69/genes.tsv.gz)包含 Lian 等（2024）新组装的 69 份拟南芥材料的 1,928,005 条基因拷贝记录，覆盖 33,916 个原始 OrthoFinder OG。输入保留多拷贝成员和原始分组中的 6,708 个单基因条目，`hog` 字段沿用作者发布的 OG 编号。全部成员均与原始 EVM 注释的 gene ID 精确匹配。染色体位置取自原始注释的基因起点，未定位 contig 上的成员保留空坐标。分组使用 Liftoff 修订前的版本。 [匹配核对表](examples/arabidopsis69/gene_id_match.tsv) · [论文](https://doi.org/10.1038/s41588-024-01715-9) · [源数据（CC0 1.0）](https://doi.org/10.17617/3.AEOJBL)
 
 PanAxis 0.1.0 将 33,880 个 OG 定位到 5 条染色体轴上，并保留了 36 条未定位记录。[离线报告](examples/arabidopsis69/output/report.html)包含染色体证据轨道、69 张全基因组 dotplot 和共识在首行的群体叠图。示例同时提供[主坐标表](examples/arabidopsis69/output/coordinates.tsv.gz)、[候选位置表](examples/arabidopsis69/output/candidates.tsv.gz)和[运行摘要](examples/arabidopsis69/output/summary.json)。
+
+![拟南芥染色体证据轨道，展示核心锚点比例、位置得分中位数和存在备选位置的比例](examples/arabidopsis69/output/figures/chromosome_evidence.svg)
+
+*每个窗口汇总共识轴上连续 100 个 OG。*
 
 ```bash
 panaxis build --genes examples/arabidopsis69/genes.tsv.gz --output-dir arabidopsis69-rebuilt

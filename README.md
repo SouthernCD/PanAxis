@@ -24,6 +24,14 @@ The [input preparation guide](examples/sorghum33/README.md) links to the origina
 
 PanAxis 0.1.0 placed 53,544 HOGs on 10 chromosome axes and retained 1,415 unplaced records. The bundled outputs include an [offline report](examples/sorghum33/output/report.html) with 33 dotplots and a consensus-first cohort plot, as well as [primary coordinates](examples/sorghum33/output/coordinates.tsv.gz), [candidate positions](examples/sorghum33/output/candidates.tsv.gz), and the [run summary](examples/sorghum33/output/summary.json).
 
+![Sorghum collinearity across 33 accessions, with the PanAxis consensus in the first row](examples/sorghum33/output/figures/cohort_collinearity.svg)
+
+*The top row shows the PanAxis consensus. Ribbons link collinear blocks between adjacent rows.*
+
+![Whole-genome dotplot comparing the PanAxis sorghum consensus with BTx623](examples/sorghum33/output/figures/accession-001.svg)
+
+*BTx623 versus the consensus. The axes show consensus HOG rank and BTx623 gene rank.*
+
 ```bash
 panaxis build --genes /path/to/sorghum33.genes.tsv.gz --output-dir sorghum33-rebuilt
 panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
@@ -34,6 +42,10 @@ panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
 The [input gene loci](examples/arabidopsis69/genes.tsv.gz) contain 1,928,005 gene occurrences from the 69 newly assembled *Arabidopsis thaliana* accessions of Lian et al. (2024). This example uses 33,916 original OrthoFinder orthogroups (OGs), including multicopy memberships and 6,708 singleton entries from the original grouping. The input field `hog` carries the published OG identifiers. All memberships matched the original EVM gene annotations by exact gene ID. The input uses gene starts from those annotations and leaves coordinates blank for unplaced contigs. It uses the grouping before the authors' Liftoff corrections. [Gene ID audit](examples/arabidopsis69/gene_id_match.tsv) · [Paper](https://doi.org/10.1038/s41588-024-01715-9) · [Source dataset (CC0 1.0)](https://doi.org/10.17617/3.AEOJBL)
 
 PanAxis 0.1.0 placed 33,880 OGs on five chromosome axes and retained 36 unplaced records. The [offline report](examples/arabidopsis69/output/report.html) includes chromosome evidence tracks, 69 whole-genome dotplots, and a consensus-first cohort plot. The [primary coordinates](examples/arabidopsis69/output/coordinates.tsv.gz), [candidate positions](examples/arabidopsis69/output/candidates.tsv.gz), and [run summary](examples/arabidopsis69/output/summary.json) are included.
+
+![Arabidopsis chromosome evidence tracks showing core anchor fraction, median position score, and alternative position fraction](examples/arabidopsis69/output/figures/chromosome_evidence.svg)
+
+*Each window summarizes 100 consecutive OGs along the consensus axis.*
 
 ```bash
 panaxis build --genes examples/arabidopsis69/genes.tsv.gz --output-dir arabidopsis69-rebuilt
