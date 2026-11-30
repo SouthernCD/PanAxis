@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+
+# Keep downloaded sorghum inputs local.
+/examples/sorghum33/*
+!/examples/sorghum33/README.md
+!/examples/sorghum33/output/

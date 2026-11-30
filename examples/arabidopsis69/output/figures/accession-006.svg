@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 650" role="img" aria-label="Whole-genome collinearity with Are-2">
+<style>text{font-family:Arial,sans-serif;fill:#20313d}</style>
+<title>Whole-genome collinearity with Are-2</title>
+<rect width="720" height="650" fill="white"/>
+<rect x="67.00" y="67.00" width="520.00" height="520.00" fill="#f8fafc"/>
+<line x1="67.00" y1="67.00" x2="67.00" y2="587.00" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="134.19" y="603.00" font-size="10" text-anchor="middle">Chr1</text>
+<line x1="201.39" y1="67.00" x2="201.39" y2="587.00" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="245.81" y="603.00" font-size="10" text-anchor="middle">Chr2</text>
+<line x1="290.23" y1="67.00" x2="290.23" y2="587.00" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="341.40" y="603.00" font-size="10" text-anchor="middle">Chr3</text>
+<line x1="392.57" y1="67.00" x2="392.57" y2="587.00" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="428.77" y="603.00" font-size="10" text-anchor="middle">Chr4</text>
+<line x1="464.97" y1="67.00" x2="464.97" y2="587.00" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="525.98" y="603.00" font-size="10" text-anchor="middle">Chr5</text>
+<line x1="67.00" y1="67.00" x2="587.00" y2="67.00" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="594.00" y="137.21" font-size="10" text-anchor="start">Chr1</text>
+<line x1="67.00" y1="199.42" x2="587.00" y2="199.42" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="594.00" y="243.83" font-size="10" text-anchor="start">Chr2</text>
+<line x1="67.00" y1="280.24" x2="587.00" y2="280.24" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="594.00" y="336.54" font-size="10" text-anchor="start">Chr3</text>
+<line x1="67.00" y1="384.83" x2="587.00" y2="384.83" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="594.00" y="428.54" font-size="10" text-anchor="start">Chr4</text>
+<line x1="67.00" y1="464.25" x2="587.00" y2="464.25" stroke="#d3dbe1" stroke-width="0.75"/>
+<text x="594.00" y="529.62" font-size="10" text-anchor="start">Chr5</text>
+<g><title>Chr1 × Chr1 · + · 8 anchors</title><line x1="85.98" y1="164.97" x2="86.71" y2="165.75" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 8 anchors</title><line x1="107.79" y1="177.63" x2="108.69" y2="178.64" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 6 anchors</title><line x1="83.09" y1="161.04" x2="83.58" y2="161.26" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 6 anchors</title><line x1="105.93" y1="174.54" x2="106.45" y2="175.31" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 7 anchors</title><line x1="94.37" y1="183.44" x2="95.26" y2="184.81" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 8 anchors</title><line x1="101.37" y1="192.23" x2="102.62" y2="194.17" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 5 anchors</title><line x1="81.07" y1="156.95" x2="81.50" y2="157.44" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · - · 8 anchors</title><line x1="194.69" y1="191.45" x2="194.81" y2="191.28" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · - · 5 anchors</title><line x1="119.94" y1="126.47" x2="120.27" y2="126.38" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · - · 6 anchors</title><line x1="103.75" y1="181.03" x2="104.30" y2="180.15" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · - · 5 anchors</title><line x1="167.42" y1="158.59" x2="167.85" y2="158.37" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · - · 5 anchors</title><line x1="92.99" y1="196.10" x2="93.51" y2="195.48" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr2 · - · 7 anchors</title><line x1="89.55" y1="202.68" x2="90.06" y2="201.37" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr2 · - · 6 anchors</title><line x1="75.65" y1="247.72" x2="76.45" y2="246.65" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr4 · + · 9 anchors</title><line x1="70.05" y1="390.05" x2="70.65" y2="391.26" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr4 · + · 5 anchors</title><line x1="67.18" y1="387.05" x2="67.68" y2="387.64" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr5 · + · 9 anchors</title><line x1="174.49" y1="536.08" x2="175.58" y2="536.87" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr5 · - · 7 anchors</title><line x1="71.84" y1="541.58" x2="72.69" y2="540.01" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr2 · + · 7 anchors</title><line x1="212.95" y1="209.01" x2="213.41" y2="209.24" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 7 anchors</title><line x1="271.92" y1="365.03" x2="272.40" y2="365.55" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 7 anchors</title><line x1="281.05" y1="375.18" x2="281.65" y2="375.76" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 9 anchors</title><line x1="275.50" y1="368.45" x2="276.93" y2="370.26" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 7 anchors</title><line x1="284.42" y1="378.25" x2="285.31" y2="378.98" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 6 anchors</title><line x1="283.25" y1="377.57" x2="283.89" y2="377.88" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 6 anchors</title><line x1="279.47" y1="372.96" x2="280.01" y2="373.60" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 6 anchors</title><line x1="277.45" y1="370.64" x2="278.12" y2="371.21" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr3 · + · 7 anchors</title><line x1="288.27" y1="382.14" x2="289.27" y2="383.51" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr4 · + · 5 anchors</title><line x1="251.45" y1="445.36" x2="251.66" y2="445.63" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr4 · + · 5 anchors</title><line x1="239.88" y1="454.97" x2="240.35" y2="455.47" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr4 · + · 5 anchors</title><line x1="248.84" y1="463.45" x2="249.18" y2="464.11" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr4 · + · 5 anchors</title><line x1="238.42" y1="453.73" x2="239.09" y2="454.61" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr2 × Chr4 · - · 5 anchors</title><line x1="243.65" y1="443.33" x2="243.87" y2="442.73" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr1 · + · 5 anchors</title><line x1="318.14" y1="140.90" x2="318.84" y2="141.41" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr1 · - · 5 anchors</title><line x1="314.42" y1="148.80" x2="314.62" y2="148.43" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr3 · + · 5 anchors</title><line x1="355.68" y1="343.25" x2="355.79" y2="343.33" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr3 · - · 5 anchors</title><line x1="356.86" y1="339.34" x2="357.92" y2="338.06" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr4 · - · 8 anchors</title><line x1="327.12" y1="414.13" x2="327.96" y2="413.40" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr4 · - · 6 anchors</title><line x1="328.96" y1="412.47" x2="329.23" y2="411.65" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr5 · + · 8 anchors</title><line x1="297.45" y1="512.06" x2="298.23" y2="512.97" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr5 · - · 6 anchors</title><line x1="299.43" y1="497.18" x2="299.81" y2="496.40" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr5 · - · 6 anchors</title><line x1="298.44" y1="511.36" x2="298.84" y2="510.48" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr5 · - · 8 anchors</title><line x1="290.76" y1="489.74" x2="292.03" y2="487.86" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr3 × Chr5 · - · 6 anchors</title><line x1="365.10" y1="570.62" x2="365.96" y2="569.61" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr4 · + · 8 anchors</title><line x1="410.29" y1="397.87" x2="410.46" y2="398.47" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr4 · + · 8 anchors</title><line x1="410.93" y1="398.62" x2="411.39" y2="398.98" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr4 · + · 8 anchors</title><line x1="435.04" y1="393.76" x2="436.06" y2="394.65" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr4 · - · 5 anchors</title><line x1="404.61" y1="397.32" x2="405.04" y2="396.72" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr5 · - · 6 anchors</title><line x1="444.78" y1="562.20" x2="445.16" y2="561.17" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr5 · - · 5 anchors</title><line x1="443.58" y1="564.72" x2="443.84" y2="564.31" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr4 × Chr5 · - · 5 anchors</title><line x1="443.99" y1="563.49" x2="444.28" y2="562.85" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr5 × Chr3 · + · 9 anchors</title><line x1="472.74" y1="299.86" x2="474.35" y2="301.50" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr5 × Chr5 · + · 6 anchors</title><line x1="479.32" y1="580.69" x2="479.72" y2="581.27" stroke="#c5cdd4" stroke-width="1"/></g>
+<g><title>Chr1 × Chr1 · + · 3156 anchors</title><line x1="67.02" y1="67.01" x2="126.64" y2="131.29" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr1 · + · 1952 anchors</title><line x1="165.25" y1="155.70" x2="201.35" y2="199.39" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr1 · + · 690 anchors</title><line x1="144.65" y1="134.31" x2="159.57" y2="150.53" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr1 · + · 119 anchors</title><line x1="163.21" y1="151.87" x2="165.24" y2="154.28" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr1 · + · 66 anchors</title><line x1="160.62" y1="150.55" x2="162.07" y2="151.78" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr1 · + · 63 anchors</title><line x1="162.11" y1="154.32" x2="163.20" y2="155.69" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr1 · + · 24 anchors</title><line x1="98.44" y1="189.22" x2="100.93" y2="191.63" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr2 · - · 13 anchors</title><line x1="73.96" y1="249.83" x2="75.17" y2="248.31" stroke="#bb4c3b" stroke-width="1.7"/></g>
+<g><title>Chr1 × Chr3 · - · 11 anchors</title><line x1="163.29" y1="305.19" x2="164.12" y2="304.33" stroke="#bb4c3b" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr2 · + · 2563 anchors</title><line x1="245.43" y1="227.09" x2="290.13" y2="280.23" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr2 · + · 611 anchors</title><line x1="230.25" y1="212.50" x2="244.79" y2="227.08" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr2 · + · 380 anchors</title><line x1="203.15" y1="199.61" x2="211.94" y2="208.93" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr2 · - · 10 anchors</title><line x1="211.94" y1="208.93" x2="212.34" y2="208.71" stroke="#bb4c3b" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr3 · + · 11 anchors</title><line x1="270.03" y1="363.13" x2="271.28" y2="364.74" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr4 · + · 11 anchors</title><line x1="247.09" y1="461.77" x2="247.99" y2="462.72" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr2 × Chr4 · - · 10 anchors</title><line x1="242.16" y1="445.05" x2="243.18" y2="443.97" stroke="#bb4c3b" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 2015 anchors</title><line x1="290.23" y1="280.25" x2="325.72" y2="321.91" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 1682 anchors</title><line x1="359.18" y1="346.10" x2="390.73" y2="383.87" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 651 anchors</title><line x1="326.39" y1="321.93" x2="339.01" y2="336.13" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 47 anchors</title><line x1="391.62" y1="383.91" x2="392.51" y2="384.82" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 39 anchors</title><line x1="339.98" y1="337.37" x2="341.45" y2="338.48" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 31 anchors</title><line x1="358.36" y1="344.48" x2="359.09" y2="345.15" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 28 anchors</title><line x1="357.38" y1="343.80" x2="357.92" y2="344.46" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 18 anchors</title><line x1="356.66" y1="338.52" x2="357.27" y2="339.14" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 17 anchors</title><line x1="357.98" y1="339.36" x2="358.35" y2="339.73" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · + · 12 anchors</title><line x1="356.46" y1="343.38" x2="356.91" y2="343.73" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr3 · - · 33 anchors</title><line x1="339.03" y1="337.33" x2="339.93" y2="336.18" stroke="#bb4c3b" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr5 · + · 12 anchors</title><line x1="292.18" y1="490.58" x2="293.41" y2="492.34" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr5 · + · 10 anchors</title><line x1="293.69" y1="492.92" x2="294.59" y2="494.39" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr3 × Chr5 · - · 10 anchors</title><line x1="334.41" y1="535.63" x2="335.79" y2="534.49" stroke="#bb4c3b" stroke-width="1.7"/></g>
+<g><title>Chr4 × Chr4 · + · 2877 anchors</title><line x1="411.42" y1="400.36" x2="464.94" y2="464.24" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr4 × Chr4 · + · 486 anchors</title><line x1="394.39" y1="385.12" x2="405.64" y2="397.72" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr5 × Chr5 · + · 2814 anchors</title><line x1="533.96" y1="523.60" x2="586.99" y2="586.99" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr5 × Chr5 · + · 1618 anchors</title><line x1="479.06" y1="479.95" x2="510.40" y2="516.06" stroke="#226d91" stroke-width="1.7"/></g>
+<g><title>Chr5 × Chr5 · + · 776 anchors</title><line x1="464.97" y1="464.25" x2="478.43" y2="479.91" stroke="#226d91" stroke-width="1.7"/></g>
+<rect x="67" y="67" width="520" height="520" fill="none" stroke="#9eabb5"/>
+<text x="327.00" y="36.00" font-size="19" text-anchor="middle">Are-2</text>
+<text x="327.00" y="628.00" font-size="14" text-anchor="middle">Consensus HOG rank</text>
+<text x="24.00" y="327.00" font-size="14" text-anchor="middle" transform="rotate(-90 24 327.0)">Accession gene rank</text>
+</svg>

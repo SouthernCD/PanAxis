@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PanAxis report</title>
+<style>
+  :root { color: #20313d; background: #f4f7f9; font: 16px/1.5 system-ui, sans-serif; }
+  body { margin: 0 auto; max-width: 1180px; padding: 24px clamp(12px, 4vw, 42px) 50px; }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 .45rem; overflow-wrap: anywhere; }
+  h1 { font-size: clamp(32px, 5vw, 52px); }
+  h2 { font-size: 24px; }
+  p { margin: .4rem 0 .8rem; }
+  a { color: #185b7d; }
+  header, section { margin-bottom: 20px; }
+  section { background: white; border: 1px solid #dbe3e9; border-radius: 12px; padding: 18px; }
+  .muted { font-size: .91rem; color: #465b69; }
+  img { display: block; width: 100%; height: auto; }
+  .wide { overflow-x: auto; }
+  .wide img { min-width: 755px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 325px), 1fr)); gap: 14px; }
+  article { border: 1px solid #dbe3e9; border-radius: 9px; padding: 12px; scroll-margin-top: 12px; }
+  ul { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 0; list-style: none; }
+  .key { display: inline-block; width: .85em; height: .25em; vertical-align: middle; }
+</style>
+<header>
+  <h1>PanAxis report</h1>
+  <p>33 accessions · 10 chromosomes ·
+     53,544 placed HOGs · 1,415 unplaced HOGs</p>
+  <p class="muted"><a href="coordinates.tsv.gz">Coordinates</a> · <a href="candidates.tsv.gz">Candidate positions</a> · <a href="summary.json">Run summary</a> · <a href="collinearity.tsv">Collinearity blocks</a> · <a href="figures/chromosome_evidence.tsv">Evidence windows</a></p>
+</header>
+<main>
+  <section aria-labelledby="evidence">
+    <h2 id="evidence">Chromosome evidence</h2>
+    <p>Core anchor fraction, median position score, and alternative location fraction in
+       100-HOG windows. Horizontal distance is measured in consensus HOG ranks.</p>
+    <div class="wide"><a href="figures/chromosome_evidence.svg">
+      <img src="figures/chromosome_evidence.svg" alt="Three chromosome evidence tracks">
+    </a></div>
+  </section>
+  <section aria-labelledby="cohort">
+    <h2 id="cohort">Cohort collinearity</h2>
+    <p>The consensus is the top row. Ribbons link collinear blocks between adjacent rows
+       on each homologous chromosome using shared HOGs with one copy on the
+       displayed chromosomes in each row. Gene order is rescaled within each band.</p>
+    <p class="muted"><span class="key" style="background:#226d91"></span> Forward
+       · <span class="key" style="background:#bb4c3b"></span> Reverse</p>
+    <div class="wide"><a href="figures/cohort_collinearity.svg">
+      <img src="figures/cohort_collinearity.svg" alt="Consensus-first stacked cohort collinearity">
+    </a></div>
+  </section>
+  <section aria-labelledby="dotplots">
+    <h2 id="dotplots">Accession comparisons</h2>
+    <p>Every input accession is compared with the same consensus using original gene
+       ranks. All chromosome pairs are considered. These accessions contributed to
+       construction of the axis.</p>
+    <p class="muted"><span class="key" style="background:#226d91"></span> Forward
+       · <span class="key" style="background:#bb4c3b"></span> Reverse
+       · <span class="key" style="background:#c5cdd4"></span> Other reported blocks.
+       Highlights require at least 10 anchors and a block compactness
+       statistic of at most 0.2.</p>
+    <nav aria-label="Jump to an accession"><ul><li><a href="#accession-001">BTx623</a></li><li><a href="#accession-002">BTx642</a></li><li><a href="#accession-003">PI_154844_Arctic</a></li><li><a href="#accession-004">PI_156178</a></li><li><a href="#accession-005">PI_180348</a></li><li><a href="#accession-006">PI_276816</a></li><li><a href="#accession-007">PI_276837</a></li><li><a href="#accession-008">PI_329301</a></li><li><a href="#accession-009">PI_329501</a></li><li><a href="#accession-010">PI_513676_Rod</a></li><li><a href="#accession-011">PI_533766_Stone</a></li><li><a href="#accession-012">PI_534133_Tom</a></li><li><a href="#accession-013">PI_565121_Fiona</a></li><li><a href="#accession-014">PI_569459</a></li><li><a href="#accession-015">PI_570071</a></li><li><a href="#accession-016">PI_576434_Ozzy</a></li><li><a href="#accession-017">PI_585966</a></li><li><a href="#accession-018">PI_597980_Green</a></li><li><a href="#accession-019">PI_655981_Carole</a></li><li><a href="#accession-020">PI_655988</a></li><li><a href="#accession-021">PI_656015_Elton</a></li><li><a href="#accession-022">PI_656023_Velvet</a></li><li><a href="#accession-023">PI_656027_Niko</a></li><li><a href="#accession-024">PI_656031</a></li><li><a href="#accession-025">PI_656044</a></li><li><a href="#accession-026">PI_656050_David</a></li><li><a href="#accession-027">PI_656057_Hootie</a></li><li><a href="#accession-028">PI_656111_Mazzy</a></li><li><a href="#accession-029">PI_660557_Joy</a></li><li><a href="#accession-030">PI_660563_Pink</a></li><li><a href="#accession-031">PI_660565</a></li><li><a href="#accession-032">RTx430</a></li><li><a href="#accession-033">Wray</a></li></ul></nav>
+    <div class="cards">
+        <article id="accession-001">
+          <h3>BTx623</h3>
+          <p class="muted">25 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-001.svg" aria-label="Open the BTx623 dotplot">
+            <img src="figures/accession-001.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus BTx623 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-002">
+          <h3>BTx642</h3>
+          <p class="muted">20 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-002.svg" aria-label="Open the BTx642 dotplot">
+            <img src="figures/accession-002.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus BTx642 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-003">
+          <h3>PI_154844_Arctic</h3>
+          <p class="muted">33 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-003.svg" aria-label="Open the PI_154844_Arctic dotplot">
+            <img src="figures/accession-003.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_154844_Arctic whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-004">
+          <h3>PI_156178</h3>
+          <p class="muted">36 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-004.svg" aria-label="Open the PI_156178 dotplot">
+            <img src="figures/accession-004.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_156178 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-005">
+          <h3>PI_180348</h3>
+          <p class="muted">36 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-005.svg" aria-label="Open the PI_180348 dotplot">
+            <img src="figures/accession-005.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_180348 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-006">
+          <h3>PI_276816</h3>
+          <p class="muted">25 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-006.svg" aria-label="Open the PI_276816 dotplot">
+            <img src="figures/accession-006.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_276816 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-007">
+          <h3>PI_276837</h3>
+          <p class="muted">21 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-007.svg" aria-label="Open the PI_276837 dotplot">
+            <img src="figures/accession-007.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_276837 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-008">
+          <h3>PI_329301</h3>
+          <p class="muted">26 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-008.svg" aria-label="Open the PI_329301 dotplot">
+            <img src="figures/accession-008.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_329301 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-009">
+          <h3>PI_329501</h3>
+          <p class="muted">46 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-009.svg" aria-label="Open the PI_329501 dotplot">
+            <img src="figures/accession-009.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_329501 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-010">
+          <h3>PI_513676_Rod</h3>
+          <p class="muted">29 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-010.svg" aria-label="Open the PI_513676_Rod dotplot">
+            <img src="figures/accession-010.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_513676_Rod whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-011">
+          <h3>PI_533766_Stone</h3>
+          <p class="muted">26 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-011.svg" aria-label="Open the PI_533766_Stone dotplot">
+            <img src="figures/accession-011.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_533766_Stone whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-012">
+          <h3>PI_534133_Tom</h3>
+          <p class="muted">22 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-012.svg" aria-label="Open the PI_534133_Tom dotplot">
+            <img src="figures/accession-012.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_534133_Tom whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-013">
+          <h3>PI_565121_Fiona</h3>
+          <p class="muted">24 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-013.svg" aria-label="Open the PI_565121_Fiona dotplot">
+            <img src="figures/accession-013.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_565121_Fiona whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-014">
+          <h3>PI_569459</h3>
+          <p class="muted">29 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-014.svg" aria-label="Open the PI_569459 dotplot">
+            <img src="figures/accession-014.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_569459 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-015">
+          <h3>PI_570071</h3>
+          <p class="muted">40 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-015.svg" aria-label="Open the PI_570071 dotplot">
+            <img src="figures/accession-015.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_570071 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-016">
+          <h3>PI_576434_Ozzy</h3>
+          <p class="muted">27 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-016.svg" aria-label="Open the PI_576434_Ozzy dotplot">
+            <img src="figures/accession-016.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_576434_Ozzy whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-017">
+          <h3>PI_585966</h3>
+          <p class="muted">46 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-017.svg" aria-label="Open the PI_585966 dotplot">
+            <img src="figures/accession-017.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_585966 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-018">
+          <h3>PI_597980_Green</h3>
+          <p class="muted">26 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-018.svg" aria-label="Open the PI_597980_Green dotplot">
+            <img src="figures/accession-018.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_597980_Green whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-019">
+          <h3>PI_655981_Carole</h3>
+          <p class="muted">24 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-019.svg" aria-label="Open the PI_655981_Carole dotplot">
+            <img src="figures/accession-019.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_655981_Carole whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-020">
+          <h3>PI_655988</h3>
+          <p class="muted">27 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-020.svg" aria-label="Open the PI_655988 dotplot">
+            <img src="figures/accession-020.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_655988 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-021">
+          <h3>PI_656015_Elton</h3>
+          <p class="muted">20 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-021.svg" aria-label="Open the PI_656015_Elton dotplot">
+            <img src="figures/accession-021.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656015_Elton whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-022">
+          <h3>PI_656023_Velvet</h3>
+          <p class="muted">24 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-022.svg" aria-label="Open the PI_656023_Velvet dotplot">
+            <img src="figures/accession-022.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656023_Velvet whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-023">
+          <h3>PI_656027_Niko</h3>
+          <p class="muted">26 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-023.svg" aria-label="Open the PI_656027_Niko dotplot">
+            <img src="figures/accession-023.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656027_Niko whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-024">
+          <h3>PI_656031</h3>
+          <p class="muted">32 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-024.svg" aria-label="Open the PI_656031 dotplot">
+            <img src="figures/accession-024.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656031 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-025">
+          <h3>PI_656044</h3>
+          <p class="muted">32 blocks · 2 highlighted reverse blocks</p>
+          <a href="figures/accession-025.svg" aria-label="Open the PI_656044 dotplot">
+            <img src="figures/accession-025.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656044 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-026">
+          <h3>PI_656050_David</h3>
+          <p class="muted">31 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-026.svg" aria-label="Open the PI_656050_David dotplot">
+            <img src="figures/accession-026.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656050_David whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-027">
+          <h3>PI_656057_Hootie</h3>
+          <p class="muted">20 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-027.svg" aria-label="Open the PI_656057_Hootie dotplot">
+            <img src="figures/accession-027.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656057_Hootie whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-028">
+          <h3>PI_656111_Mazzy</h3>
+          <p class="muted">21 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-028.svg" aria-label="Open the PI_656111_Mazzy dotplot">
+            <img src="figures/accession-028.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_656111_Mazzy whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-029">
+          <h3>PI_660557_Joy</h3>
+          <p class="muted">26 blocks · 0 highlighted reverse blocks</p>
+          <a href="figures/accession-029.svg" aria-label="Open the PI_660557_Joy dotplot">
+            <img src="figures/accession-029.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_660557_Joy whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-030">
+          <h3>PI_660563_Pink</h3>
+          <p class="muted">27 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-030.svg" aria-label="Open the PI_660563_Pink dotplot">
+            <img src="figures/accession-030.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_660563_Pink whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-031">
+          <h3>PI_660565</h3>
+          <p class="muted">47 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-031.svg" aria-label="Open the PI_660565 dotplot">
+            <img src="figures/accession-031.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus PI_660565 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-032">
+          <h3>RTx430</h3>
+          <p class="muted">32 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-032.svg" aria-label="Open the RTx430 dotplot">
+            <img src="figures/accession-032.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus RTx430 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-033">
+          <h3>Wray</h3>
+          <p class="muted">27 blocks · 1 highlighted reverse blocks</p>
+          <a href="figures/accession-033.svg" aria-label="Open the Wray dotplot">
+            <img src="figures/accession-033.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Wray whole-genome dotplot">
+          </a>
+        </article></div>
+  </section>
+</main>
+</html>

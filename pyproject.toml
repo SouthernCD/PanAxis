@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panaxis"
+dynamic = ["version"]
+description = "A reference-independent gene-level coordinate system for population-scale pangenomics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND BSD-2-Clause"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Yuxing Xu"}]
+dependencies = []
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.6", "numpy>=1.24"]
+
+[project.scripts]
+panaxis = "panaxis.cli:main"
+
+[tool.setuptools]
+packages = ["panaxis"]
+
+[tool.setuptools.dynamic]
+version = {attr = "panaxis.__version__"}

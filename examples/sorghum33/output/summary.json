@@ -1,0 +1,105 @@
+{
+  "accessions": [
+    "BTx623",
+    "BTx642",
+    "PI_154844_Arctic",
+    "PI_156178",
+    "PI_180348",
+    "PI_276816",
+    "PI_276837",
+    "PI_329301",
+    "PI_329501",
+    "PI_513676_Rod",
+    "PI_533766_Stone",
+    "PI_534133_Tom",
+    "PI_565121_Fiona",
+    "PI_569459",
+    "PI_570071",
+    "PI_576434_Ozzy",
+    "PI_585966",
+    "PI_597980_Green",
+    "PI_655981_Carole",
+    "PI_655988",
+    "PI_656015_Elton",
+    "PI_656023_Velvet",
+    "PI_656027_Niko",
+    "PI_656031",
+    "PI_656044",
+    "PI_656050_David",
+    "PI_656057_Hootie",
+    "PI_656111_Mazzy",
+    "PI_660557_Joy",
+    "PI_660563_Pink",
+    "PI_660565",
+    "RTx430",
+    "Wray"
+  ],
+  "min_local_support": 2,
+  "n_genes": 988756,
+  "n_hogs": 54959,
+  "n_placed": 53544,
+  "n_unplaced": 1415,
+  "chromosomes": [
+    {
+      "chromosome": "Chr01",
+      "n_core_anchors": 2821,
+      "n_placed": 8736,
+      "n_local_conflicts_removed": 29
+    },
+    {
+      "chromosome": "Chr02",
+      "n_core_anchors": 2094,
+      "n_placed": 6657,
+      "n_local_conflicts_removed": 34
+    },
+    {
+      "chromosome": "Chr03",
+      "n_core_anchors": 2219,
+      "n_placed": 7310,
+      "n_local_conflicts_removed": 27
+    },
+    {
+      "chromosome": "Chr04",
+      "n_core_anchors": 1631,
+      "n_placed": 5961,
+      "n_local_conflicts_removed": 21
+    },
+    {
+      "chromosome": "Chr05",
+      "n_core_anchors": 641,
+      "n_placed": 4296,
+      "n_local_conflicts_removed": 46
+    },
+    {
+      "chromosome": "Chr06",
+      "n_core_anchors": 1484,
+      "n_placed": 4610,
+      "n_local_conflicts_removed": 11
+    },
+    {
+      "chromosome": "Chr07",
+      "n_core_anchors": 957,
+      "n_placed": 3934,
+      "n_local_conflicts_removed": 20
+    },
+    {
+      "chromosome": "Chr08",
+      "n_core_anchors": 673,
+      "n_placed": 3376,
+      "n_local_conflicts_removed": 20
+    },
+    {
+      "chromosome": "Chr09",
+      "n_core_anchors": 1320,
+      "n_placed": 4155,
+      "n_local_conflicts_removed": 17
+    },
+    {
+      "chromosome": "Chr10",
+      "n_core_anchors": 1354,
+      "n_placed": 4509,
+      "n_local_conflicts_removed": 26
+    }
+  ],
+  "panaxis_version": "0.1.0"
+}

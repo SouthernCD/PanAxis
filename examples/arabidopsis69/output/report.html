@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PanAxis report</title>
+<style>
+  :root { color: #20313d; background: #f4f7f9; font: 16px/1.5 system-ui, sans-serif; }
+  body { margin: 0 auto; max-width: 1180px; padding: 24px clamp(12px, 4vw, 42px) 50px; }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 .45rem; overflow-wrap: anywhere; }
+  h1 { font-size: clamp(32px, 5vw, 52px); }
+  h2 { font-size: 24px; }
+  p { margin: .4rem 0 .8rem; }
+  a { color: #185b7d; }
+  header, section { margin-bottom: 20px; }
+  section { background: white; border: 1px solid #dbe3e9; border-radius: 12px; padding: 18px; }
+  .muted { font-size: .91rem; color: #465b69; }
+  img { display: block; width: 100%; height: auto; }
+  .wide { overflow-x: auto; }
+  .wide img { min-width: 755px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 325px), 1fr)); gap: 14px; }
+  article { border: 1px solid #dbe3e9; border-radius: 9px; padding: 12px; scroll-margin-top: 12px; }
+  ul { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 0; list-style: none; }
+  .key { display: inline-block; width: .85em; height: .25em; vertical-align: middle; }
+</style>
+<header>
+  <h1>PanAxis report</h1>
+  <p>69 accessions · 5 chromosomes ·
+     33,880 placed HOGs · 36 unplaced HOGs</p>
+  <p class="muted"><a href="coordinates.tsv.gz">Coordinates</a> · <a href="candidates.tsv.gz">Candidate positions</a> · <a href="summary.json">Run summary</a> · <a href="collinearity.tsv">Collinearity blocks</a> · <a href="figures/chromosome_evidence.tsv">Evidence windows</a></p>
+</header>
+<main>
+  <section aria-labelledby="evidence">
+    <h2 id="evidence">Chromosome evidence</h2>
+    <p>Core anchor fraction, median position score, and alternative location fraction in
+       100-HOG windows. Horizontal distance is measured in consensus HOG ranks.</p>
+    <div class="wide"><a href="figures/chromosome_evidence.svg">
+      <img src="figures/chromosome_evidence.svg" alt="Three chromosome evidence tracks">
+    </a></div>
+  </section>
+  <section aria-labelledby="cohort">
+    <h2 id="cohort">Cohort collinearity</h2>
+    <p>The consensus is the top row. Ribbons link collinear blocks between adjacent rows
+       on each homologous chromosome using shared HOGs with one copy on the
+       displayed chromosomes in each row. Gene order is rescaled within each band.</p>
+    <p class="muted"><span class="key" style="background:#226d91"></span> Forward
+       · <span class="key" style="background:#bb4c3b"></span> Reverse</p>
+    <div class="wide"><a href="figures/cohort_collinearity.svg">
+      <img src="figures/cohort_collinearity.svg" alt="Consensus-first stacked cohort collinearity">
+    </a></div>
+  </section>
+  <section aria-labelledby="dotplots">
+    <h2 id="dotplots">Accession comparisons</h2>
+    <p>Every input accession is compared with the same consensus using original gene
+       ranks. All chromosome pairs are considered. These accessions contributed to
+       construction of the axis.</p>
+    <p class="muted"><span class="key" style="background:#226d91"></span> Forward
+       · <span class="key" style="background:#bb4c3b"></span> Reverse
+       · <span class="key" style="background:#c5cdd4"></span> Other reported blocks.
+       Highlights require at least 10 anchors and a block compactness
+       statistic of at most 0.2.</p>
+    <nav aria-label="Jump to an accession"><ul><li><a href="#accession-001">Abd-0</a></li><li><a href="#accession-002">Altai-5</a></li><li><a href="#accession-003">Anz-0</a></li><li><a href="#accession-004">Are-1</a></li><li><a href="#accession-005">Are-10</a></li><li><a href="#accession-006">Are-2</a></li><li><a href="#accession-007">Are-6</a></li><li><a href="#accession-008">Bay-0</a></li><li><a href="#accession-009">Bla-1</a></li><li><a href="#accession-010">Blh-1</a></li><li><a href="#accession-011">Bur-0</a></li><li><a href="#accession-012">Can-0</a></li><li><a href="#accession-013">Cant-1</a></li><li><a href="#accession-014">Co-4</a></li><li><a href="#accession-015">Col-0</a></li><li><a href="#accession-016">Ct-1</a></li><li><a href="#accession-017">Cvi-0</a></li><li><a href="#accession-018">Db-1</a></li><li><a href="#accession-019">Dog-4</a></li><li><a href="#accession-020">Edi-0</a></li><li><a href="#accession-021">Elh-2</a></li><li><a href="#accession-022">Est-0</a></li><li><a href="#accession-023">Est-1</a></li><li><a href="#accession-024">Etna-2</a></li><li><a href="#accession-025">Ge-0</a></li><li><a href="#accession-026">Geg-14</a></li><li><a href="#accession-027">Had-6b</a></li><li><a href="#accession-028">Hiroshima</a></li><li><a href="#accession-029">Ice-1</a></li><li><a href="#accession-030">Ishikawa</a></li><li><a href="#accession-031">Ita-0</a></li><li><a href="#accession-032">Jea</a></li><li><a href="#accession-033">Kar-1</a></li><li><a href="#accession-034">Kas-1</a></li><li><a href="#accession-035">Kyr-1</a></li><li><a href="#accession-036">Kz-9</a></li><li><a href="#accession-037">Mh-0</a></li><li><a href="#accession-038">Mr-0</a></li><li><a href="#accession-039">Ms-0</a></li><li><a href="#accession-040">N13</a></li><li><a href="#accession-041">Nemrut-1</a></li><li><a href="#accession-042">No-0</a></li><li><a href="#accession-043">Nok-1</a></li><li><a href="#accession-044">Nov-02</a></li><li><a href="#accession-045">Oy-0</a></li><li><a href="#accession-046">Pyl-1</a></li><li><a href="#accession-047">Qar-8a</a></li><li><a href="#accession-048">RRS10</a></li><li><a href="#accession-049">Rab-R1</a></li><li><a href="#accession-050">Ri-0</a></li><li><a href="#accession-051">Rld-2</a></li><li><a href="#accession-052">Rubezhnoe-1</a></li><li><a href="#accession-053">Sah-0</a></li><li><a href="#accession-054">Sf-2</a></li><li><a href="#accession-055">Shahdara</a></li><li><a href="#accession-056">Shigu-2</a></li><li><a href="#accession-057">St-0</a></li><li><a href="#accession-058">Stw-0</a></li><li><a href="#accession-059">Sus-1</a></li><li><a href="#accession-060">Tanz-1</a></li><li><a href="#accession-061">Taz-0</a></li><li><a href="#accession-062">Toufl-1</a></li><li><a href="#accession-063">Tsu-0</a></li><li><a href="#accession-064">Tul-0</a></li><li><a href="#accession-065">Valsi-1</a></li><li><a href="#accession-066">Yo-0</a></li><li><a href="#accession-067">Zal-1</a></li><li><a href="#accession-068">Zin9</a></li><li><a href="#accession-069">ws-4</a></li></ul></nav>
+    <div class="cards">
+        <article id="accession-001">
+          <h3>Abd-0</h3>
+          <p class="muted">78 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-001.svg" aria-label="Open the Abd-0 dotplot">
+            <img src="figures/accession-001.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Abd-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-002">
+          <h3>Altai-5</h3>
+          <p class="muted">78 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-002.svg" aria-label="Open the Altai-5 dotplot">
+            <img src="figures/accession-002.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Altai-5 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-003">
+          <h3>Anz-0</h3>
+          <p class="muted">83 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-003.svg" aria-label="Open the Anz-0 dotplot">
+            <img src="figures/accession-003.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Anz-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-004">
+          <h3>Are-1</h3>
+          <p class="muted">90 blocks · 10 highlighted reverse blocks</p>
+          <a href="figures/accession-004.svg" aria-label="Open the Are-1 dotplot">
+            <img src="figures/accession-004.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Are-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-005">
+          <h3>Are-10</h3>
+          <p class="muted">89 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-005.svg" aria-label="Open the Are-10 dotplot">
+            <img src="figures/accession-005.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Are-10 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-006">
+          <h3>Are-2</h3>
+          <p class="muted">87 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-006.svg" aria-label="Open the Are-2 dotplot">
+            <img src="figures/accession-006.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Are-2 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-007">
+          <h3>Are-6</h3>
+          <p class="muted">85 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-007.svg" aria-label="Open the Are-6 dotplot">
+            <img src="figures/accession-007.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Are-6 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-008">
+          <h3>Bay-0</h3>
+          <p class="muted">74 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-008.svg" aria-label="Open the Bay-0 dotplot">
+            <img src="figures/accession-008.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Bay-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-009">
+          <h3>Bla-1</h3>
+          <p class="muted">78 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-009.svg" aria-label="Open the Bla-1 dotplot">
+            <img src="figures/accession-009.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Bla-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-010">
+          <h3>Blh-1</h3>
+          <p class="muted">81 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-010.svg" aria-label="Open the Blh-1 dotplot">
+            <img src="figures/accession-010.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Blh-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-011">
+          <h3>Bur-0</h3>
+          <p class="muted">81 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-011.svg" aria-label="Open the Bur-0 dotplot">
+            <img src="figures/accession-011.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Bur-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-012">
+          <h3>Can-0</h3>
+          <p class="muted">80 blocks · 8 highlighted reverse blocks</p>
+          <a href="figures/accession-012.svg" aria-label="Open the Can-0 dotplot">
+            <img src="figures/accession-012.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Can-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-013">
+          <h3>Cant-1</h3>
+          <p class="muted">88 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-013.svg" aria-label="Open the Cant-1 dotplot">
+            <img src="figures/accession-013.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Cant-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-014">
+          <h3>Co-4</h3>
+          <p class="muted">81 blocks · 8 highlighted reverse blocks</p>
+          <a href="figures/accession-014.svg" aria-label="Open the Co-4 dotplot">
+            <img src="figures/accession-014.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Co-4 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-015">
+          <h3>Col-0</h3>
+          <p class="muted">80 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-015.svg" aria-label="Open the Col-0 dotplot">
+            <img src="figures/accession-015.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Col-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-016">
+          <h3>Ct-1</h3>
+          <p class="muted">78 blocks · 3 highlighted reverse blocks</p>
+          <a href="figures/accession-016.svg" aria-label="Open the Ct-1 dotplot">
+            <img src="figures/accession-016.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ct-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-017">
+          <h3>Cvi-0</h3>
+          <p class="muted">78 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-017.svg" aria-label="Open the Cvi-0 dotplot">
+            <img src="figures/accession-017.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Cvi-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-018">
+          <h3>Db-1</h3>
+          <p class="muted">77 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-018.svg" aria-label="Open the Db-1 dotplot">
+            <img src="figures/accession-018.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Db-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-019">
+          <h3>Dog-4</h3>
+          <p class="muted">80 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-019.svg" aria-label="Open the Dog-4 dotplot">
+            <img src="figures/accession-019.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Dog-4 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-020">
+          <h3>Edi-0</h3>
+          <p class="muted">81 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-020.svg" aria-label="Open the Edi-0 dotplot">
+            <img src="figures/accession-020.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Edi-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-021">
+          <h3>Elh-2</h3>
+          <p class="muted">85 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-021.svg" aria-label="Open the Elh-2 dotplot">
+            <img src="figures/accession-021.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Elh-2 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-022">
+          <h3>Est-0</h3>
+          <p class="muted">81 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-022.svg" aria-label="Open the Est-0 dotplot">
+            <img src="figures/accession-022.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Est-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-023">
+          <h3>Est-1</h3>
+          <p class="muted">84 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-023.svg" aria-label="Open the Est-1 dotplot">
+            <img src="figures/accession-023.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Est-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-024">
+          <h3>Etna-2</h3>
+          <p class="muted">93 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-024.svg" aria-label="Open the Etna-2 dotplot">
+            <img src="figures/accession-024.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Etna-2 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-025">
+          <h3>Ge-0</h3>
+          <p class="muted">83 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-025.svg" aria-label="Open the Ge-0 dotplot">
+            <img src="figures/accession-025.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ge-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-026">
+          <h3>Geg-14</h3>
+          <p class="muted">97 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-026.svg" aria-label="Open the Geg-14 dotplot">
+            <img src="figures/accession-026.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Geg-14 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-027">
+          <h3>Had-6b</h3>
+          <p class="muted">87 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-027.svg" aria-label="Open the Had-6b dotplot">
+            <img src="figures/accession-027.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Had-6b whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-028">
+          <h3>Hiroshima</h3>
+          <p class="muted">92 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-028.svg" aria-label="Open the Hiroshima dotplot">
+            <img src="figures/accession-028.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Hiroshima whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-029">
+          <h3>Ice-1</h3>
+          <p class="muted">78 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-029.svg" aria-label="Open the Ice-1 dotplot">
+            <img src="figures/accession-029.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ice-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-030">
+          <h3>Ishikawa</h3>
+          <p class="muted">91 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-030.svg" aria-label="Open the Ishikawa dotplot">
+            <img src="figures/accession-030.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ishikawa whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-031">
+          <h3>Ita-0</h3>
+          <p class="muted">99 blocks · 10 highlighted reverse blocks</p>
+          <a href="figures/accession-031.svg" aria-label="Open the Ita-0 dotplot">
+            <img src="figures/accession-031.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ita-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-032">
+          <h3>Jea</h3>
+          <p class="muted">82 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-032.svg" aria-label="Open the Jea dotplot">
+            <img src="figures/accession-032.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Jea whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-033">
+          <h3>Kar-1</h3>
+          <p class="muted">82 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-033.svg" aria-label="Open the Kar-1 dotplot">
+            <img src="figures/accession-033.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Kar-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-034">
+          <h3>Kas-1</h3>
+          <p class="muted">79 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-034.svg" aria-label="Open the Kas-1 dotplot">
+            <img src="figures/accession-034.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Kas-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-035">
+          <h3>Kyr-1</h3>
+          <p class="muted">78 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-035.svg" aria-label="Open the Kyr-1 dotplot">
+            <img src="figures/accession-035.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Kyr-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-036">
+          <h3>Kz-9</h3>
+          <p class="muted">75 blocks · 8 highlighted reverse blocks</p>
+          <a href="figures/accession-036.svg" aria-label="Open the Kz-9 dotplot">
+            <img src="figures/accession-036.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Kz-9 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-037">
+          <h3>Mh-0</h3>
+          <p class="muted">82 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-037.svg" aria-label="Open the Mh-0 dotplot">
+            <img src="figures/accession-037.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Mh-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-038">
+          <h3>Mr-0</h3>
+          <p class="muted">89 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-038.svg" aria-label="Open the Mr-0 dotplot">
+            <img src="figures/accession-038.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Mr-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-039">
+          <h3>Ms-0</h3>
+          <p class="muted">79 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-039.svg" aria-label="Open the Ms-0 dotplot">
+            <img src="figures/accession-039.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ms-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-040">
+          <h3>N13</h3>
+          <p class="muted">85 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-040.svg" aria-label="Open the N13 dotplot">
+            <img src="figures/accession-040.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus N13 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-041">
+          <h3>Nemrut-1</h3>
+          <p class="muted">82 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-041.svg" aria-label="Open the Nemrut-1 dotplot">
+            <img src="figures/accession-041.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Nemrut-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-042">
+          <h3>No-0</h3>
+          <p class="muted">75 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-042.svg" aria-label="Open the No-0 dotplot">
+            <img src="figures/accession-042.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus No-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-043">
+          <h3>Nok-1</h3>
+          <p class="muted">79 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-043.svg" aria-label="Open the Nok-1 dotplot">
+            <img src="figures/accession-043.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Nok-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-044">
+          <h3>Nov-02</h3>
+          <p class="muted">85 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-044.svg" aria-label="Open the Nov-02 dotplot">
+            <img src="figures/accession-044.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Nov-02 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-045">
+          <h3>Oy-0</h3>
+          <p class="muted">79 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-045.svg" aria-label="Open the Oy-0 dotplot">
+            <img src="figures/accession-045.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Oy-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-046">
+          <h3>Pyl-1</h3>
+          <p class="muted">78 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-046.svg" aria-label="Open the Pyl-1 dotplot">
+            <img src="figures/accession-046.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Pyl-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-047">
+          <h3>Qar-8a</h3>
+          <p class="muted">91 blocks · 9 highlighted reverse blocks</p>
+          <a href="figures/accession-047.svg" aria-label="Open the Qar-8a dotplot">
+            <img src="figures/accession-047.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Qar-8a whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-048">
+          <h3>RRS10</h3>
+          <p class="muted">84 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-048.svg" aria-label="Open the RRS10 dotplot">
+            <img src="figures/accession-048.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus RRS10 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-049">
+          <h3>Rab-R1</h3>
+          <p class="muted">96 blocks · 10 highlighted reverse blocks</p>
+          <a href="figures/accession-049.svg" aria-label="Open the Rab-R1 dotplot">
+            <img src="figures/accession-049.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Rab-R1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-050">
+          <h3>Ri-0</h3>
+          <p class="muted">77 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-050.svg" aria-label="Open the Ri-0 dotplot">
+            <img src="figures/accession-050.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Ri-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-051">
+          <h3>Rld-2</h3>
+          <p class="muted">80 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-051.svg" aria-label="Open the Rld-2 dotplot">
+            <img src="figures/accession-051.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Rld-2 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-052">
+          <h3>Rubezhnoe-1</h3>
+          <p class="muted">99 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-052.svg" aria-label="Open the Rubezhnoe-1 dotplot">
+            <img src="figures/accession-052.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Rubezhnoe-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-053">
+          <h3>Sah-0</h3>
+          <p class="muted">96 blocks · 8 highlighted reverse blocks</p>
+          <a href="figures/accession-053.svg" aria-label="Open the Sah-0 dotplot">
+            <img src="figures/accession-053.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Sah-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-054">
+          <h3>Sf-2</h3>
+          <p class="muted">80 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-054.svg" aria-label="Open the Sf-2 dotplot">
+            <img src="figures/accession-054.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Sf-2 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-055">
+          <h3>Shahdara</h3>
+          <p class="muted">85 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-055.svg" aria-label="Open the Shahdara dotplot">
+            <img src="figures/accession-055.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Shahdara whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-056">
+          <h3>Shigu-2</h3>
+          <p class="muted">81 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-056.svg" aria-label="Open the Shigu-2 dotplot">
+            <img src="figures/accession-056.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Shigu-2 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-057">
+          <h3>St-0</h3>
+          <p class="muted">87 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-057.svg" aria-label="Open the St-0 dotplot">
+            <img src="figures/accession-057.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus St-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-058">
+          <h3>Stw-0</h3>
+          <p class="muted">82 blocks · 4 highlighted reverse blocks</p>
+          <a href="figures/accession-058.svg" aria-label="Open the Stw-0 dotplot">
+            <img src="figures/accession-058.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Stw-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-059">
+          <h3>Sus-1</h3>
+          <p class="muted">81 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-059.svg" aria-label="Open the Sus-1 dotplot">
+            <img src="figures/accession-059.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Sus-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-060">
+          <h3>Tanz-1</h3>
+          <p class="muted">92 blocks · 9 highlighted reverse blocks</p>
+          <a href="figures/accession-060.svg" aria-label="Open the Tanz-1 dotplot">
+            <img src="figures/accession-060.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Tanz-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-061">
+          <h3>Taz-0</h3>
+          <p class="muted">89 blocks · 8 highlighted reverse blocks</p>
+          <a href="figures/accession-061.svg" aria-label="Open the Taz-0 dotplot">
+            <img src="figures/accession-061.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Taz-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-062">
+          <h3>Toufl-1</h3>
+          <p class="muted">89 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-062.svg" aria-label="Open the Toufl-1 dotplot">
+            <img src="figures/accession-062.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Toufl-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-063">
+          <h3>Tsu-0</h3>
+          <p class="muted">78 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-063.svg" aria-label="Open the Tsu-0 dotplot">
+            <img src="figures/accession-063.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Tsu-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-064">
+          <h3>Tul-0</h3>
+          <p class="muted">82 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-064.svg" aria-label="Open the Tul-0 dotplot">
+            <img src="figures/accession-064.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Tul-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-065">
+          <h3>Valsi-1</h3>
+          <p class="muted">80 blocks · 6 highlighted reverse blocks</p>
+          <a href="figures/accession-065.svg" aria-label="Open the Valsi-1 dotplot">
+            <img src="figures/accession-065.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Valsi-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-066">
+          <h3>Yo-0</h3>
+          <p class="muted">76 blocks · 5 highlighted reverse blocks</p>
+          <a href="figures/accession-066.svg" aria-label="Open the Yo-0 dotplot">
+            <img src="figures/accession-066.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Yo-0 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-067">
+          <h3>Zal-1</h3>
+          <p class="muted">97 blocks · 9 highlighted reverse blocks</p>
+          <a href="figures/accession-067.svg" aria-label="Open the Zal-1 dotplot">
+            <img src="figures/accession-067.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Zal-1 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-068">
+          <h3>Zin9</h3>
+          <p class="muted">84 blocks · 7 highlighted reverse blocks</p>
+          <a href="figures/accession-068.svg" aria-label="Open the Zin9 dotplot">
+            <img src="figures/accession-068.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus Zin9 whole-genome dotplot">
+          </a>
+        </article>
+        <article id="accession-069">
+          <h3>ws-4</h3>
+          <p class="muted">84 blocks · 8 highlighted reverse blocks</p>
+          <a href="figures/accession-069.svg" aria-label="Open the ws-4 dotplot">
+            <img src="figures/accession-069.svg" loading="lazy" width="720" height="650"
+                 alt="Consensus versus ws-4 whole-genome dotplot">
+          </a>
+        </article></div>
+  </section>
+</main>
+</html>
