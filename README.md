@@ -14,15 +14,20 @@ The output includes a primary record for every HOG, including groups whose posit
 
 ## Quick start
 
-Run from this directory with Python 3.10 or newer. Building and querying an axis uses the Python standard library.
+Requires Python 3.10 or newer. [PanAxis on PyPI](https://pypi.org/project/panaxis/)
 
 ```bash
-python -m pip install .
+pip install panaxis
+```
+
+Run the bundled example from the repository root.
+
+```bash
 panaxis build --genes examples/genes.tsv --output-dir demo-results
 panaxis locate demo-results/coordinates.tsv HOG_X HOG_Z
 ```
 
-You can also use `python -m panaxis` from this directory without installing. In the example, two accessions place `HOG_X` between `HOG_A` and `HOG_B`, and a third places it between `HOG_B` and `HOG_C`. `HOG_Z` occurs on an unplaced scaffold, so its primary row has empty coordinate fields.
+From the repository root, you can also install with `python -m pip install .` or run directly with `python -m panaxis`. In the example, two accessions place `HOG_X` between `HOG_A` and `HOG_B`, and a third places it between `HOG_B` and `HOG_C`. `HOG_Z` occurs on an unplaced scaffold, so its primary row has empty coordinate fields.
 
 ## Real example with 33 sorghum accessions
 

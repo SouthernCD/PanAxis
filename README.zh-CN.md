@@ -14,15 +14,20 @@ PanAxis 整合多份材料的原始基因排列和共线性证据，为每条同
 
 ## 快速开始
 
-在本目录使用 Python 3.10 或更新版本。建轴和查询只用 Python 标准库。
+需要 Python 3.10 或更新版本。 [PanAxis 的 PyPI 页面](https://pypi.org/project/panaxis/)
 
 ```bash
-python -m pip install .
+pip install panaxis
+```
+
+在仓库根目录运行示例。
+
+```bash
 panaxis build --genes examples/genes.tsv --output-dir demo-results
 panaxis locate demo-results/coordinates.tsv HOG_X HOG_Z
 ```
 
-也可以直接在本目录运行 `python -m panaxis`。示例中两份材料支持 `HOG_X` 位于 `HOG_A` 和 `HOG_B` 之间，另一份支持它位于 `HOG_B` 和 `HOG_C` 之间。`HOG_Z` 来自未定位 scaffold，主表的坐标字段为空。
+也可以在仓库根目录用 `python -m pip install .` 从源码安装，或直接运行 `python -m panaxis`。示例中两份材料支持 `HOG_X` 位于 `HOG_A` 和 `HOG_B` 之间，另一份支持它位于 `HOG_B` 和 `HOG_C` 之间。`HOG_Z` 来自未定位 scaffold，主表的坐标字段为空。
 
 ## 33 份高粱材料的真实示例
 
