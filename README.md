@@ -4,7 +4,11 @@
 
 **A reference-independent gene-level coordinate system for population-scale pangenomics.**
 
-PanAxis places hierarchical orthologous groups (HOGs) on chromosome-wise consensus axes built from original gene orders across accessions. It gives each HOG one primary location for plotting, and preserves alternative locations and their support. Every HOG is exported, including HOGs whose coordinates could not be inferred.
+Pangenome studies can group genes from different accessions into hierarchical orthologous groups (HOGs). Comparing where those HOGs occur still calls for a shared chromosome coordinate system. Many ancestral chromosome reconstruction methods rely on a species tree and often draw on outgroups for evolutionary context. Within species, frequent hybridization and recombination can make a single bifurcating tree a poor description of population history. [AGORA](https://doi.org/10.1038/s41559-022-01956-z) · [ANGES](https://doi.org/10.1093/bioinformatics/bts457)
+
+PanAxis integrates original gene orders and collinearity across accessions to build a gene-level consensus axis for each homologous chromosome. It requires no designated reference genome, outgroup, or phylogenetic tree. The axes provide a common coordinate system for pangenome visualization, comparative genomics, and population genetic analyses.
+
+The output includes a primary record for every HOG, including groups whose positions remain unresolved. Alternative locations and their support are also retained.
 
 ## Quick start
 
