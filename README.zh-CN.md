@@ -1,5 +1,7 @@
 # PanAxis
 
+[![PanAxis 项目 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692376.svg)](https://doi.org/10.5281/zenodo.24692376)
+
 [English](README.md)
 
 **构建群体泛基因组的基因共识坐标系。**
@@ -91,6 +93,6 @@ Python API 为 `panaxis.build_coordinates`，接收 `panaxis.GeneLocus` 记录�
 
 ## 引用和许可
 
-如果在研究中使用 PanAxis，请根据 [CITATION.cff](CITATION.cff) 中的信息引用实际运行的软件版本。
+如果在研究中使用了 PanAxis v0.1.0，请引用该版本的归档记录。 [版本 DOI 10.5281/zenodo.24692377](https://doi.org/10.5281/zenodo.24692377) · [CITATION.cff](CITATION.cff)
 
 PanAxis 采用 [MIT 许可证](LICENSE)。[NOTICE](NOTICE) 记录共线性区块搜索代码的来源，并保留上游的 BSD-2-Clause 许可和版权声明。真实示例的数据来源见各示例章节。

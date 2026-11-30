@@ -1,5 +1,7 @@
 # PanAxis
 
+[![PanAxis project DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692376.svg)](https://doi.org/10.5281/zenodo.24692376)
+
 [简体中文](README.zh-CN.md)
 
 **A reference-independent gene-level coordinate system for population-scale pangenomics.**
@@ -91,6 +93,6 @@ The Python API is `panaxis.build_coordinates`, which takes `panaxis.GeneLocus` r
 
 ## Citation and license
 
-If you use PanAxis in research, cite the software version you ran using the metadata in [CITATION.cff](CITATION.cff).
+If you used PanAxis v0.1.0 in your research, cite the archived release using its [version DOI 10.5281/zenodo.24692377](https://doi.org/10.5281/zenodo.24692377). The citation metadata is available in [CITATION.cff](CITATION.cff).
 
 PanAxis is released under the [MIT License](LICENSE). The [NOTICE](NOTICE) records the provenance of the collinear-block search and includes the upstream BSD-2-Clause license and copyright. The real examples use data from the sources cited in their example sections.

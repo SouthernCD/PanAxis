@@ -3,6 +3,7 @@ message: "If you use PanAxis in your research, please cite the version you used.
 type: software
 title: "PanAxis: a reference-independent gene-level coordinate system for population-scale pangenomics"
 version: "0.1.0"
+doi: "10.5281/zenodo.24692377"
 license: MIT
 authors:
   - given-names: Yuxing
