@@ -4,7 +4,7 @@
 
 **A reference-independent gene-level coordinate system for population-scale pangenomics.**
 
-Pangenome studies can group genes from different accessions into hierarchical orthologous groups (HOGs). Comparing where those HOGs occur still calls for a shared chromosome coordinate system. Many ancestral chromosome reconstruction methods rely on a species tree and often draw on outgroups for evolutionary context. Within species, frequent hybridization and recombination can make a single bifurcating tree a poor description of population history. [AGORA](https://doi.org/10.1038/s41559-022-01956-z) · [ANGES](https://doi.org/10.1093/bioinformatics/bts457)
+Pangenome studies can group genes from different accessions into hierarchical orthologous groups (HOGs). Comparing where those HOGs occur still calls for a shared chromosome coordinate system. Many ancestral chromosome reconstruction methods rely on a species tree and often draw on outgroups for evolutionary context. Within species, frequent hybridization and recombination can make a single bifurcating tree a poor description of population history.
 
 PanAxis integrates original gene orders and collinearity across accessions to build a gene-level consensus axis for each homologous chromosome. It requires no designated reference genome, outgroup, or phylogenetic tree. The axes provide a common coordinate system for pangenome visualization, comparative genomics, and population genetic analyses.
 
@@ -47,7 +47,7 @@ panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
 
 ## Real example with 69 Arabidopsis accessions
 
-The [input gene loci](examples/arabidopsis69/genes.tsv.gz) contain 1,928,005 gene occurrences from the 69 newly assembled *Arabidopsis thaliana* accessions of Lian et al. (2024). This example uses 33,916 original OrthoFinder orthogroups (OGs), including multicopy memberships and 6,708 singleton entries from the original grouping. The input field `hog` carries the published OG identifiers. All memberships matched the original EVM gene annotations by exact gene ID. The input uses gene starts from those annotations and leaves coordinates blank for unplaced contigs. It uses the grouping before the authors' Liftoff corrections. [Gene ID audit](examples/arabidopsis69/gene_id_match.tsv) · [Paper](https://doi.org/10.1038/s41588-024-01715-9) · [Source dataset (CC0 1.0)](https://doi.org/10.17617/3.AEOJBL)
+The [input gene loci](examples/arabidopsis69/genes.tsv.gz) contain 1,928,005 gene occurrences from the 69 newly assembled *Arabidopsis thaliana* accessions of Lian et al. (2024). This example uses 33,916 original orthogroups (OGs), including multicopy memberships and 6,708 singleton entries from the original grouping. The input field `hog` carries the published OG identifiers. All memberships matched the original gene annotations by exact gene ID. The input uses gene starts from those annotations and leaves coordinates blank for unplaced contigs. It uses the authors’ grouping before annotation-based revisions. [Gene ID audit](examples/arabidopsis69/gene_id_match.tsv) · [Paper](https://doi.org/10.1038/s41588-024-01715-9) · [Source dataset (CC0 1.0)](https://doi.org/10.17617/3.AEOJBL)
 
 PanAxis 0.1.0 placed 33,880 OGs on five chromosome axes and retained 36 unplaced records. The [offline report](examples/arabidopsis69/output/report.html) includes chromosome evidence tracks, 69 whole-genome dotplots, and a consensus-first cohort plot. The [primary coordinates](examples/arabidopsis69/output/coordinates.tsv.gz), [candidate positions](examples/arabidopsis69/output/candidates.tsv.gz), and [run summary](examples/arabidopsis69/output/summary.json) are included.
 
@@ -87,7 +87,7 @@ PanAxis chooses HOGs present exactly once across each accession's supplied genom
 
 For a candidate location, each accession contributes its strongest observation. Tight two-sided support contributes 1 vote, wider two-sided support 0.5, and one-sided support 0.25. The score is 100 times the weighted votes divided by the cohort size. Location scores summarize support for an inferred order. They have no base-pair units or probability interpretation. The tables also report chromosome support, interval support, and local ordering support separately. Axes depend on the cohort and input annotations, so use the same built coordinate table when comparing plots or analyses.
 
-The Python API is `panaxis.build_coordinates`, which takes `panaxis.GeneLocus` records. Lower-level consensus and optional collinear-block search and comparison helpers are available in `panaxis.consensus`. Install `.[plot]` to use its Matplotlib dotplot helper.
+The Python API is `panaxis.build_coordinates`, which takes `panaxis.GeneLocus` records. Lower-level consensus and optional collinear-block search and comparison helpers are available in `panaxis.consensus`. Install `.[plot]` to use its dotplot helper.
 
 ## Citation and license
 

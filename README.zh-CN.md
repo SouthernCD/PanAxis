@@ -4,7 +4,7 @@
 
 **构建群体泛基因组的基因共识坐标系。**
 
-泛基因组研究可以把不同材料的基因划分为层级直系同源组（HOG），但有了分组，仍需要一套统一的染色体坐标，才能在同一条轴上定位和比较这些 HOG。许多祖先染色体重建方法依赖物种树，也常借助外群提供演化信息。对于频繁发生杂交和重组的种内群体，一棵分叉树往往难以完整描述其演化关系。 [AGORA](https://doi.org/10.1038/s41559-022-01956-z) · [ANGES](https://doi.org/10.1093/bioinformatics/bts457)
+泛基因组研究可以把不同材料的基因划分为层级直系同源组（HOG），但有了分组，仍需要一套统一的染色体坐标，才能在同一条轴上定位和比较这些 HOG。许多祖先染色体重建方法依赖物种树，也常借助外群提供演化信息。对于频繁发生杂交和重组的种内群体，一棵分叉树往往难以完整描述其演化关系。
 
 PanAxis 整合多份材料的原始基因排列和共线性证据，为每条同源染色体建立基因级共识坐标轴，无需指定单一参考基因组，也无需输入外群或系统发育树。这套坐标可用于泛基因组可视化、比较基因组学和群体遗传学分析。
 
@@ -47,7 +47,7 @@ panaxis locate examples/sorghum33/output/coordinates.tsv.gz HOG038060
 
 ## 69 份拟南芥材料的真实示例
 
-[基因位点输入](examples/arabidopsis69/genes.tsv.gz)包含 Lian 等（2024）新组装的 69 份拟南芥材料的 1,928,005 条基因拷贝记录，覆盖 33,916 个原始 OrthoFinder OG。输入保留多拷贝成员和原始分组中的 6,708 个单基因条目，`hog` 字段沿用作者发布的 OG 编号。全部成员均与原始 EVM 注释的 gene ID 精确匹配。染色体位置取自原始注释的基因起点，未定位 contig 上的成员保留空坐标。分组使用 Liftoff 修订前的版本。 [匹配核对表](examples/arabidopsis69/gene_id_match.tsv) · [论文](https://doi.org/10.1038/s41588-024-01715-9) · [源数据（CC0 1.0）](https://doi.org/10.17617/3.AEOJBL)
+[基因位点输入](examples/arabidopsis69/genes.tsv.gz)包含 Lian 等（2024）新组装的 69 份拟南芥材料的 1,928,005 条基因拷贝记录，覆盖 33,916 个原始 OG。输入保留多拷贝成员和原始分组中的 6,708 个单基因条目，`hog` 字段沿用作者发布的 OG 编号。全部成员均与原始基因注释的 gene ID 精确匹配。染色体位置取自原始注释的基因起点，未定位 contig 上的成员保留空坐标。分组使用作者基于注释修订前的版本。 [匹配核对表](examples/arabidopsis69/gene_id_match.tsv) · [论文](https://doi.org/10.1038/s41588-024-01715-9) · [源数据（CC0 1.0）](https://doi.org/10.17617/3.AEOJBL)
 
 PanAxis 0.1.0 将 33,880 个 OG 定位到 5 条染色体轴上，并保留了 36 条未定位记录。[离线报告](examples/arabidopsis69/output/report.html)包含染色体证据轨道、69 张全基因组 dotplot 和共识在首行的群体叠图。示例同时提供[主坐标表](examples/arabidopsis69/output/coordinates.tsv.gz)、[候选位置表](examples/arabidopsis69/output/candidates.tsv.gz)和[运行摘要](examples/arabidopsis69/output/summary.json)。
 
@@ -87,7 +87,7 @@ PanAxis 先选出在每份材料的全基因组输入中恰好出现一次、且
 
 对一个候选位置，每份材料只贡献最强的一条观测。紧邻双侧锚点计 1 票，跨度较宽的双侧锚点计 0.5 票，单侧锚点计 0.25 票。位置分数等于加权票数除以材料总数再乘 100，表示材料对推断位置的支持程度。坐标的单位是基因顺序，分数用于比较定位证据。结果还分别记录染色体、区间和局部顺序的支持度。坐标取决于材料和注释版本，跨分析或跨图比较时应使用同一份已生成的坐标表。
 
-Python API 为 `panaxis.build_coordinates`，接收 `panaxis.GeneLocus` 记录。低层建轴函数和可选的共线性区块查找和比较函数位于 `panaxis.consensus`。用 `.[plot]` 安装绘图依赖后，可以调用其中的 Matplotlib dotplot 函数。
+Python API 为 `panaxis.build_coordinates`，接收 `panaxis.GeneLocus` 记录。低层建轴函数和可选的共线性区块查找和比较函数位于 `panaxis.consensus`。用 `.[plot]` 安装绘图依赖后，可以调用其中的 dotplot 函数。
 
 ## 引用和许可
 
