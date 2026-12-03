@@ -1,6 +1,7 @@
 # PanAxis
 
 [![PanAxis project DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692376.svg)](https://doi.org/10.5281/zenodo.24692376)
+[![Bioconda version](https://img.shields.io/conda/vn/bioconda/panaxis?label=Bioconda)](https://anaconda.org/bioconda/panaxis)
 
 [简体中文](README.zh-CN.md)
 
@@ -18,6 +19,12 @@ Requires Python 3.10 or newer. [PanAxis on PyPI](https://pypi.org/project/panaxi
 
 ```bash
 pip install panaxis
+```
+
+Install from Bioconda with Conda.
+
+```bash
+conda install -c conda-forge -c bioconda panaxis=0.1.0
 ```
 
 Run the bundled example from the repository root.

@@ -1,6 +1,7 @@
 # PanAxis
 
 [![PanAxis 项目 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692376.svg)](https://doi.org/10.5281/zenodo.24692376)
+[![Bioconda 版本](https://img.shields.io/conda/vn/bioconda/panaxis?label=Bioconda)](https://anaconda.org/bioconda/panaxis)
 
 [English](README.md)
 
@@ -18,6 +19,12 @@ PanAxis 整合多份材料的原始基因排列和共线性证据，为每条同
 
 ```bash
 pip install panaxis
+```
+
+也可以用 Conda 从 Bioconda 安装。
+
+```bash
+conda install -c conda-forge -c bioconda panaxis=0.1.0
 ```
 
 在仓库根目录运行示例。
